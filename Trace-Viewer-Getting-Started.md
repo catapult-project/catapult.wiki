@@ -1,7 +1,7 @@
 Using Trace Viewer Casually
 ==================================
- * [[Embedding]] the trace-viewer in your own app.
- * How to [[extend and customize|ExtendingAndCustomizing]] the trace-viewer to suit your domain
+ * [[Embedding-Trace-Viewer]] the trace-viewer in your own app.
+ * How to [[extend and customize|Extending-and-Customizing-Trace-Viewer]] the trace-viewer to suit your domain
 
 Making Traces
 =============
@@ -10,11 +10,11 @@ Making Traces
  * [Chrome's trace_event.h](http://src.chromium.org/chrome/trunk/src/base/debug/trace_event.h) if you're in Chrome's ecosystem
  * [ftrace](https://www.kernel.org/doc/Documentation/trace/ftrace.txt) for generating traces on Linux
 
-Note: trace-viewer supports custom trace file formats. Just [[add an importer|ExtendingAndCustomizing]] to trace viewer for your favorite file format.
+Note: trace-viewer supports custom trace file formats. Just [[add an importer|Extending-and-Customizing-Trace-Viewer]] to trace viewer for your favorite file format.
 
 Contributing New Stuff
 ======================
  * Join our Google Groups: [trace-viewer](https://groups.google.com/forum/#!forum/trace-viewer), [trace-viewer-bugs](https://groups.google.com/forum/#!forum/trace-viewer-bugs)
- * Learn how to start: [[Contributing]]
+ * Learn how to start: [Contributing](https://github.com/catapult-project/catapult/blob/master/CONTRIBUTING.md)
  * Pick a feature from the [tracing wish list](https://docs.google.com/a/chromium.org/document/d/1T1UJHIgImSEPSugCt2TFrkNsraBFITPHpYFGDJStePc/preview).
- * Familiarize yourself with the [[Internals]] and our [[TraceViewerComponents]].
+ * Familiarize yourself with the [[Trace-Viewer's-Internals]] and our [[Trace-Viewer-Components]].
