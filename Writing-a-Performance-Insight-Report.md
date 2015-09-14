@@ -1,0 +1,1 @@
+See this [Google Doc](https://docs.google.com/a/chromium.org/document/d/1RUCckOL0Lmv6tUyuZP-n_eT_YSwPXZtrszI51OO8wTA/edit?usp=sharing) for details.
