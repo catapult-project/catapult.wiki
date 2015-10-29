@@ -38,7 +38,7 @@ vulcanize or trace2html will show the current set of configs we support, which m
 `trace_viewer/extras/*_config.html`. Some of the other configs are smaller, leading to a more compact redistributable.
 
 # Customizing
-For more information on how to customize and extend trace viewer, see [ExtendingAndCustomizing](ExtendingAndCustomizing)
+For more information on how to customize and extend trace viewer, see [Extending-and-Customizing-Trace-Viewer](ExtendingAndCustomizing)
 
 # Example
 See bin/index.html for an example of using the embedding system.
