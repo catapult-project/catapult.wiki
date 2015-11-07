@@ -34,7 +34,7 @@ With the viewer created, you need to then make a TraceModel:
     var i = new tr.importer.Import(m);
     var p = i.importTracesWithProgressDialog([result]);
     p.then(function() {
-      viewer.modle = model;
+      viewer.model = model;
     }, onImportFail);
 
 ```
